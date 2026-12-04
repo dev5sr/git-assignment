@@ -1,0 +1,3 @@
+#!/bin/sh
+echo "Git hook executed successfully!"
+git diff --check
